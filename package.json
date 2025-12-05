@@ -1,0 +1,28 @@
+{
+  "name": "chrome-my-tab",
+  "version": "1.0.0",
+  "description": "A beautiful custom Chrome new tab page with recently visited sites and customizable search",
+  "main": "script.js",
+  "scripts": {
+    "dev": "bun run --watch script.js",
+    "build": "bun build script.js --outdir ./dist",
+    "icons": "node convert-icons.js",
+    "lint": "echo 'Linting...'",
+    "format": "echo 'Formatting...'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "new-tab",
+    "browser",
+    "productivity"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.254",
+    "sharp": "^0.34.5"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

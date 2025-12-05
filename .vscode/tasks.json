@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Chrome Extension Development",
+			"type": "shell",
+			"command": "echo",
+			"args": [
+				"Starting Chrome extension development environment..."
+			],
+			"group": "build",
+			"isBackground": false
+		}
+	]
+}

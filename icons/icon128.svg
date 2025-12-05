@@ -1,0 +1,22 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#764ba2;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="url(#grad3)"/>
+  <!-- Main search icon -->
+  <circle cx="64" cy="48" r="16" fill="white" opacity="0.9"/>
+  <!-- Grid representation -->
+  <rect x="40" y="72" width="48" height="8" rx="4" fill="white" opacity="0.9"/>
+  <rect x="45" y="85" width="38" height="6" rx="3" fill="white" opacity="0.7"/>
+  <rect x="50" y="95" width="28" height="4" rx="2" fill="white" opacity="0.5"/>
+  <!-- Small dots representing grid items -->
+  <circle cx="48" cy="108" r="3" fill="white" opacity="0.6"/>
+  <circle cx="58" cy="108" r="3" fill="white" opacity="0.6"/>
+  <circle cx="68" cy="108" r="3" fill="white" opacity="0.6"/>
+  <circle cx="78" cy="108" r="3" fill="white" opacity="0.6"/>
+</svg>
